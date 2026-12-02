@@ -283,23 +283,14 @@
                     </div>
 
                     <!-- Delivery Charge Highlight Info -->
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
                         <div class="bg-white/90 p-3 rounded-xl border border-stone-200 flex items-center gap-2.5">
                             <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-truck"></i>
                             </div>
                             <div>
-                                <p class="font-bold text-stone-800">ঢাকা রেগুলার: ৳৯০/বই</p>
-                                <p class="text-stone-500 text-xs">২ দিনের মধ্যে ডেলিভারি</p>
-                            </div>
-                        </div>
-                        <div class="bg-white/90 p-3 rounded-xl border border-stone-200 flex items-center gap-2.5">
-                            <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-bolt"></i>
-                            </div>
-                            <div>
-                                <p class="font-bold text-stone-800">ঢাকা সেইম ডে: ৳১৭০/বই</p>
-                                <p class="text-stone-500 text-xs">একই দিনে জরুরি ডেলিভারি</p>
+                                <p class="font-bold text-stone-800">ঢাকা সিটি কর্পোরেশন ভিতরে: ৳৯০/বই</p>
+                                <p class="text-stone-500 text-xs">ঢাকা সিটি কর্পোরেশন এলাকায় ডেলিভারি</p>
                             </div>
                         </div>
                         <div class="bg-white/90 p-3 rounded-xl border border-stone-200 flex items-center gap-2.5">
@@ -307,7 +298,7 @@
                                 <i class="fa-solid fa-map-location-dot"></i>
                             </div>
                             <div>
-                                <p class="font-bold text-stone-800">ঢাকার বাইরে: ৳১৫০/বই</p>
+                                <p class="font-bold text-stone-800">ঢাকা সিটি'র বাইরে (সারা বাংলাদেশ): ৳১৭০/বই</p>
                                 <p class="text-stone-500 text-xs">সারা দেশে কুরিয়ার ডেলিভারি</p>
                             </div>
                         </div>
@@ -511,51 +502,33 @@
                         </div>
 
                         <div class="space-y-3" id="deliveryOptionsContainer">
-                            <!-- Option 1: Inside Dhaka Regular (90 BDT/book) -->
-                            <div id="delCard-dhaka_regular" onclick="selectDelivery('dhaka_regular')" class="delivery-card p-4 rounded-xl border-2 border-emerald-800 bg-emerald-50/80 cursor-pointer transition flex items-center justify-between gap-3">
+                            <!-- Option 1: Inside Dhaka City Corporation (90 BDT/book) -->
+                            <div id="delCard-inside_dhaka_city" onclick="selectDelivery('inside_dhaka_city')" class="delivery-card p-4 rounded-xl border-2 border-emerald-800 bg-emerald-50/80 cursor-pointer transition flex items-center justify-between gap-3">
                                 <div class="flex items-start gap-3">
-                                    <input type="radio" name="deliveryOption" id="radio-dhaka_regular" value="dhaka_regular" checked class="mt-1 w-4 h-4 accent-emerald-800 cursor-pointer">
+                                    <input type="radio" name="deliveryOption" id="radio-inside_dhaka_city" value="inside_dhaka_city" checked class="mt-1 w-4 h-4 accent-emerald-800 cursor-pointer">
                                     <div>
-                                        <p class="font-bold text-stone-900 text-sm sm:text-base">ঢাকার ভিতরে — রেগুলার ডেলিভারি (২ দিনের মধ্যে)</p>
+                                        <p class="font-bold text-stone-900 text-sm sm:text-base">ঢাকা সিটি কর্পোরেশন ভিতরে</p>
                                         <p class="text-xs text-stone-600 mt-0.5">প্রতি বই (১.৫ কেজি) ডেলিভারি চার্জ ৳৯০</p>
                                     </div>
                                 </div>
                                 <div class="text-right shrink-0">
-                                    <span id="delPrice-dhaka_regular" class="font-extrabold text-emerald-900 text-base sm:text-lg block">৳৯০</span>
-                                    <span id="delFormula-dhaka_regular" class="text-[11px] text-stone-500">১টি বই × ৳৯০</span>
+                                    <span id="delPrice-inside_dhaka_city" class="font-extrabold text-emerald-900 text-base sm:text-lg block">৳৯০</span>
+                                    <span id="delFormula-inside_dhaka_city" class="text-[11px] text-stone-500">১টি বই × ৳৯০</span>
                                 </div>
                             </div>
 
-                            <!-- Option 2: Inside Dhaka Same Day (170 BDT/book) -->
-                            <div id="delCard-dhaka_sameday" onclick="selectDelivery('dhaka_sameday')" class="delivery-card p-4 rounded-xl border border-stone-300 bg-white hover:border-emerald-500 cursor-pointer transition flex items-center justify-between gap-3">
+                            <!-- Option 2: Outside Dhaka City - All Bangladesh (170 BDT/book) -->
+                            <div id="delCard-outside_dhaka_city" onclick="selectDelivery('outside_dhaka_city')" class="delivery-card p-4 rounded-xl border border-stone-300 bg-white hover:border-emerald-500 cursor-pointer transition flex items-center justify-between gap-3">
                                 <div class="flex items-start gap-3">
-                                    <input type="radio" name="deliveryOption" id="radio-dhaka_sameday" value="dhaka_sameday" class="mt-1 w-4 h-4 accent-emerald-800 cursor-pointer">
+                                    <input type="radio" name="deliveryOption" id="radio-outside_dhaka_city" value="outside_dhaka_city" class="mt-1 w-4 h-4 accent-emerald-800 cursor-pointer">
                                     <div>
-                                        <div class="flex flex-wrap items-center gap-1.5">
-                                            <p class="font-bold text-stone-900 text-sm sm:text-base">ঢাকার ভিতরে — সেইম ডে ডেলিভারি (একই দিনে)</p>
-                                            <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-900 text-[10px] font-bold">শুধুমাত্র ঢাকা</span>
-                                        </div>
-                                        <p class="text-xs text-stone-600 mt-0.5">প্রতি বই (১.৫ কেজি) জরুরি ডেলিভারি চার্জ ৳১৭০</p>
+                                        <p class="font-bold text-stone-900 text-sm sm:text-base">ঢাকা সিটি'র বাইরে (সারা বাংলাদেশ)</p>
+                                        <p class="text-xs text-stone-600 mt-0.5">সারা বাংলাদেশ (প্রতি ১.৫ কেজি বই ৳১৭০)</p>
                                     </div>
                                 </div>
                                 <div class="text-right shrink-0">
-                                    <span id="delPrice-dhaka_sameday" class="font-extrabold text-stone-800 text-base sm:text-lg block">৳১৭০</span>
-                                    <span id="delFormula-dhaka_sameday" class="text-[11px] text-stone-500">১টি বই × ৳১৭০</span>
-                                </div>
-                            </div>
-
-                            <!-- Option 3: Outside Dhaka Regular (150 BDT/book) -->
-                            <div id="delCard-outside_dhaka" onclick="selectDelivery('outside_dhaka')" class="delivery-card p-4 rounded-xl border border-stone-300 bg-white hover:border-emerald-500 cursor-pointer transition flex items-center justify-between gap-3">
-                                <div class="flex items-start gap-3">
-                                    <input type="radio" name="deliveryOption" id="radio-outside_dhaka" value="outside_dhaka" class="mt-1 w-4 h-4 accent-emerald-800 cursor-pointer">
-                                    <div>
-                                        <p class="font-bold text-stone-900 text-sm sm:text-base">ঢাকার বাইরে — রেগুলার কুরিয়ার ডেলিভারি</p>
-                                        <p class="text-xs text-stone-600 mt-0.5">সারা বাংলাদেশ (প্রতি ১.৫ কেজি বই ৳১৫০)</p>
-                                    </div>
-                                </div>
-                                <div class="text-right shrink-0">
-                                    <span id="delPrice-outside_dhaka" class="font-extrabold text-stone-800 text-base sm:text-lg block">৳১৫০</span>
-                                    <span id="delFormula-outside_dhaka" class="text-[11px] text-stone-500">১টি বই × ৳১৫০</span>
+                                    <span id="delPrice-outside_dhaka_city" class="font-extrabold text-stone-800 text-base sm:text-lg block">৳১৭০</span>
+                                    <span id="delFormula-outside_dhaka_city" class="text-[11px] text-stone-500">১টি বই × ৳১৭০</span>
                                 </div>
                             </div>
                         </div>
@@ -725,7 +698,7 @@
                                 <span id="summarySubtotal" class="font-bold text-white">৳৭৫০</span>
                             </div>
                             <div class="flex justify-between text-emerald-200">
-                                <span id="summaryDeliveryLabel">ডেলিভারি চার্জ (ঢাকা রেগুলার • ১ × ৳৯০)</span>
+                                <span id="summaryDeliveryLabel">ডেলিভারি চার্জ (ঢাকা সিটি ভিতরে • ১ × ৳৯০)</span>
                                 <span id="summaryDeliveryCost" class="font-bold text-white">৳৯০</span>
                             </div>
                             <div class="flex justify-between text-emerald-200">
@@ -786,7 +759,7 @@
                         <i class="fa-solid fa-chevron-down text-emerald-800 group-open:rotate-180 transition"></i>
                     </summary>
                     <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">
-                        "সীরাতুর রাসূল (ছাঃ)" বইটি বৃহৎ কলেবরের প্রিমিয়াম হার্ডকভার সংস্করণ, যার প্রতিটি বইয়ের ওজন প্রায় দেড় কেজি। কুরিয়ার সার্ভিসের ওজনভিত্তিক নীতিমালা অনুযায়ী প্রতি ১.৫ কেজি পার্সেলের জন্য ঢাকার ভিতরে রেগুলার ৳৯০, ঢাকার ভিতরে সেইম ডে ৳১৭০ এবং ঢাকার বাইরে ৳১৫০ চার্জ প্রযোজ্য হয়।
+                        "সীরাতুর রাসূল (ছাঃ)" বইটি বৃহৎ কলেবরের প্রিমিয়াম হার্ডকভার সংস্করণ, যার প্রতিটি বইয়ের ওজন প্রায় দেড় কেজি। কুরিয়ার সার্ভিসের ওজনভিত্তিক নীতিমালা অনুযায়ী প্রতি ১.৫ কেজি পার্সেলের জন্য ঢাকা সিটি কর্পোরেশন ভিতরে ৳৯০ এবং ঢাকা সিটি'র বাইরে (সারা বাংলাদেশ) ৳১৭০ চার্জ প্রযোজ্য হয়।
                     </p>
                 </details>
 
@@ -802,11 +775,11 @@
 
                 <details class="group bg-stone-50 rounded-2xl border border-stone-200 p-4 sm:p-5">
                     <summary class="font-bold text-stone-900 cursor-pointer flex items-center justify-between list-none">
-                        <span>৩. ঢাকার ভিতরে সেইম ডে ডেলিভারি কীভাবে পাব?</span>
+                        <span>৩. ঢাকা সিটি কর্পোরেশন ভিতরে ও বাইরে ডেলিভারি কীভাবে পাব?</span>
                         <i class="fa-solid fa-chevron-down text-emerald-800 group-open:rotate-180 transition"></i>
                     </summary>
                     <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">
-                        দুপুর ২টার মধ্যে অর্ডার কনফার্ম করে "ঢাকার ভিতরে — সেইম ডে ডেলিভারি (৳১৭০/বই)" নির্বাচন করলে ইনশাআল্লাহ সেদিনই আপনার ঠিকানায় বই পৌঁছে দেওয়া হবে।
+                        ঢাকা সিটি কর্পোরেশন এলাকায় হোম ডেলিভারির জন্য "ঢাকা সিটি কর্পোরেশন ভিতরে (৳৯০/বই)" এবং ঢাকার বাইরে সারা বাংলাদেশের যেকোনো জেলা-উপজেলায় ডেলিভারির জন্য "ঢাকা সিটি'র বাইরে (সারা বাংলাদেশ) (৳১৭০/বই)" নির্বাচন করে অর্ডার কনফার্ম করলে দ্রুততম সময়ে আপনার ঠিকানায় বই পৌঁছে দেওয়া হবে।
                     </p>
                 </details>
 
@@ -904,17 +877,13 @@
             <div class="space-y-2.5">
                 <label class="block text-sm font-bold text-stone-800">ডেলিভারি এলাকা নির্বাচন করুন:</label>
                 <div class="space-y-2 text-xs sm:text-sm">
-                    <button type="button" onclick="selectDelivery('dhaka_regular')" id="drawerDel-dhaka_regular" class="w-full p-3 rounded-xl border-2 border-emerald-800 bg-emerald-50 text-left flex justify-between items-center font-semibold cursor-pointer">
-                        <span>ঢাকার ভিতরে (রেগুলার • ৳৯০/বই)</span>
-                        <span id="drawerDelPrice-dhaka_regular" class="font-bold text-emerald-900">৳৯০</span>
+                    <button type="button" onclick="selectDelivery('inside_dhaka_city')" id="drawerDel-inside_dhaka_city" class="w-full p-3 rounded-xl border-2 border-emerald-800 bg-emerald-50 text-left flex justify-between items-center font-semibold cursor-pointer">
+                        <span>ঢাকা সিটি কর্পোরেশন ভিতরে (৳৯০/বই)</span>
+                        <span id="drawerDelPrice-inside_dhaka_city" class="font-bold text-emerald-900">৳৯০</span>
                     </button>
-                    <button type="button" onclick="selectDelivery('dhaka_sameday')" id="drawerDel-dhaka_sameday" class="w-full p-3 rounded-xl border border-stone-300 bg-white text-left flex justify-between items-center font-semibold cursor-pointer">
-                        <span>ঢাকার ভিতরে (সেইম ডে • ৳১৭০/বই)</span>
-                        <span id="drawerDelPrice-dhaka_sameday" class="font-bold text-stone-800">৳১৭০</span>
-                    </button>
-                    <button type="button" onclick="selectDelivery('outside_dhaka')" id="drawerDel-outside_dhaka" class="w-full p-3 rounded-xl border border-stone-300 bg-white text-left flex justify-between items-center font-semibold cursor-pointer">
-                        <span>ঢাকার বাইরে (রেগুলার • ৳১৫০/বই)</span>
-                        <span id="drawerDelPrice-outside_dhaka" class="font-bold text-stone-800">৳১৫০</span>
+                    <button type="button" onclick="selectDelivery('outside_dhaka_city')" id="drawerDel-outside_dhaka_city" class="w-full p-3 rounded-xl border border-stone-300 bg-white text-left flex justify-between items-center font-semibold cursor-pointer">
+                        <span>ঢাকা সিটি'র বাইরে (সারা বাংলাদেশ • ৳১৭০/বই)</span>
+                        <span id="drawerDelPrice-outside_dhaka_city" class="font-bold text-stone-800">৳১৭০</span>
                     </button>
                 </div>
             </div>
@@ -1107,13 +1076,12 @@
         const BOOK_PRICE = 750;
         const BOOK_WEIGHT_KG = 1.5;
         const DELIVERY_RATES = {
-            dhaka_regular: { label: 'ঢাকার ভিতরে (রেগুলার • ২ দিনের মধ্যে)', shortLabel: 'ঢাকা রেগুলার', rate: 90 },
-            dhaka_sameday: { label: 'ঢাকার ভিতরে (সেইম ডে • একই দিনে)', shortLabel: 'ঢাকা সেইম ডে', rate: 170 },
-            outside_dhaka: { label: 'ঢাকার বাইরে (রেগুলার কুরিয়ার)', shortLabel: 'ঢাকার বাইরে', rate: 150 }
+            inside_dhaka_city: { label: 'ঢাকা সিটি কর্পোরেশন ভিতরে', shortLabel: 'ঢাকা সিটি ভিতরে', rate: 90 },
+            outside_dhaka_city: { label: "ঢাকা সিটি'র বাইরে (সারা বাংলাদেশ)", shortLabel: "ঢাকা সিটি'র বাইরে", rate: 170 }
         };
 
         let quantity = 1;
-        let selectedDelivery = 'dhaka_regular';
+        let selectedDelivery = 'inside_dhaka_city';
         let selectedPayment = 'advance_qr'; // Default selected: Bangla QR
         let orderCounter = 100; // Starts at 100, so first order becomes 101
         let latestOrderPlainText = '';
@@ -1366,7 +1334,7 @@
             document.getElementById('heroSubtotalDisplay').textContent = formatBDT(subtotal);
             document.getElementById('heroWeightInfo').textContent = 'মোট ওজন: ' + bnWeight;
 
-            // Update All 3 Delivery Cards Per-Book Multiplied Prices
+            // Update Delivery Cards Per-Book Multiplied Prices
             Object.keys(DELIVERY_RATES).forEach(key => {
                 const rate = DELIVERY_RATES[key].rate;
                 const totalForOption = quantity * rate;
@@ -1588,7 +1556,7 @@
         // Initialize Page
         window.addEventListener('DOMContentLoaded', () => {
             renderReviews();
-            selectDelivery('dhaka_regular');
+            selectDelivery('inside_dhaka_city');
             selectPayment('advance_qr');
             updateUI();
         });
